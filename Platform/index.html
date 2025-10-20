@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pageant Scoring System</title>
+</head>
+<body>
+    <h2 style="margin-left:40px;">Pageant Scoring System</h2>
+
+    <div style="border:2px solid black; width:350px; padding:10px; margin-left:40px;">
+    
+        <div style="text-align:center;">
+            <div style="display:inline-block; border:1px solid black; width:80px; margin:5px;">
+                <p>Talent</p>
+                <p>30%</p>
+            </div>
+            <div style="display:inline-block; border:1px solid black; width:80px; margin:5px;">
+                <p>Production</p>
+                <p>20%</p>
+            </div>
+            <div style="display:inline-block; border:1px solid black; width:80px; margin:5px;">
+                <p>Gown</p>
+                <p>50%</p>
+            </div>
+        </div>
+
+        <p><b>Contestant 1:</b></p>
+        Talent: <input type="number" id="t1"><br>
+        Production: <input type="number" id="p1"><br>
+        Gown: <input type="number" id="g1"><br><br>
+
+        <p><b>Contestant 2:</b></p>
+        Talent: <input type="number" id="t2"><br>
+        Production: <input type="number" id="p2"><br>
+        Gown: <input type="number" id="g2"><br><br>
+
+        <p><b>Contestant 3:</b></p>
+        Talent: <input type="number" id="t3"><br>
+        Production: <input type="number" id="p3"><br>
+        Gown: <input type="number" id="g3"><br><br>
+
+        <button onclick="computeScores()">Compute</button>
+
+        <h3>Output:</h3>
+        <div id="output"></div>
+    </div>
+
+    <script src="compute.js"></script>
+</body>
+</html>
